@@ -49,14 +49,14 @@ A small, automatically refreshed window into the work. [See all merged pull requ
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#836](https://github.com/Rekin226/aquascope/pull/836) | Record the fallback that ran in the study manifest |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#829](https://github.com/Rekin226/aquascope/pull/829) | Report the largest observation gaps with their own dates |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#835](https://github.com/Rekin226/aquascope/pull/835) | Catch unknown study tools during a CLI dry run |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#828](https://github.com/Rekin226/aquascope/pull/828) | Keep saved study results consistent with the current run |
+| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9329](https://github.com/sqlfluff/sqlfluff/pull/9329) | Postgres: use the documented ALTER TABLE syntax for enabling rules |
+| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9330](https://github.com/sqlfluff/sqlfluff/pull/9330) | Docs: show how to skip indentation for selected clauses |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#824](https://github.com/Rekin226/aquascope/pull/824) | Evaluate GEOGLOWS-to-SWORD reach matching in New Zealand |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#823](https://github.com/Rekin226/aquascope/pull/823) | Couple elevation-band CemaNeige snowmelt to GR4J calibration |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#822](https://github.com/Rekin226/aquascope/pull/822) | Compare full-record and post-change design floods in Studio |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#826](https://github.com/Rekin226/aquascope/pull/826) | Preserve benchmark evidence when rescoring plan files |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#820](https://github.com/Rekin226/aquascope/pull/820) | Preserve forecast history when the published index cannot be read |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#827](https://github.com/Rekin226/aquascope/pull/827) | Show demand and soil-triggered applications separately in the irrigat... |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#825](https://github.com/Rekin226/aquascope/pull/825) | Add a Japanese quickstart for the AquaScope README |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#821](https://github.com/Rekin226/aquascope/pull/821) | Describe the lead window when a gauge has no scores to rank |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#819](https://github.com/Rekin226/aquascope/pull/819) | Use the unrounded median for gauge forecast error factors |
 <!-- MERGED:END -->
 
 </details>
