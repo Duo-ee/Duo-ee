@@ -49,14 +49,14 @@ A small, automatically refreshed window into the work. [See all merged pull requ
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#834](https://github.com/Rekin226/aquascope/pull/834) | Record the fingerprint of the result Studio actually saves |
+| [Pr0xS/PixelDeck](https://github.com/Pr0xS/PixelDeck) | [#105](https://github.com/Pr0xS/PixelDeck/pull/105) | fix: explain when groups export at Base size |
+| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9346](https://github.com/sqlfluff/sqlfluff/pull/9346) | Redshift: parse ALTER TABLE ADD COLUMN attributes in any order (#9339) |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#833](https://github.com/Rekin226/aquascope/pull/833) | Use the outlet drainage area when finding donor gauges for a point |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#832](https://github.com/Rekin226/aquascope/pull/832) | Compare ungauged flow estimates from five and ten donor catchments |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#830](https://github.com/Rekin226/aquascope/pull/830) | Calculate gauge coverage from finite observations and their flags |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#836](https://github.com/Rekin226/aquascope/pull/836) | Record the fallback that ran in the study manifest |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#829](https://github.com/Rekin226/aquascope/pull/829) | Report the largest observation gaps with their own dates |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#835](https://github.com/Rekin226/aquascope/pull/835) | Catch unknown study tools during a CLI dry run |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#828](https://github.com/Rekin226/aquascope/pull/828) | Keep saved study results consistent with the current run |
-| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9329](https://github.com/sqlfluff/sqlfluff/pull/9329) | Postgres: use the documented ALTER TABLE syntax for enabling rules |
-| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9330](https://github.com/sqlfluff/sqlfluff/pull/9330) | Docs: show how to skip indentation for selected clauses |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#824](https://github.com/Rekin226/aquascope/pull/824) | Evaluate GEOGLOWS-to-SWORD reach matching in New Zealand |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#823](https://github.com/Rekin226/aquascope/pull/823) | Couple elevation-band CemaNeige snowmelt to GR4J calibration |
 <!-- MERGED:END -->
 
 </details>
