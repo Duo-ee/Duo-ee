@@ -49,14 +49,14 @@ A small, automatically refreshed window into the work. [See all merged pull requ
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#841](https://github.com/Rekin226/aquascope/pull/841) | Report day-long outages in subdaily quality records |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#780](https://github.com/Rekin226/aquascope/pull/780) | feat: look up names for snapped river reaches |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#834](https://github.com/Rekin226/aquascope/pull/834) | Record the fingerprint of the result Studio actually saves |
 | [Pr0xS/PixelDeck](https://github.com/Pr0xS/PixelDeck) | [#105](https://github.com/Pr0xS/PixelDeck/pull/105) | fix: explain when groups export at Base size |
 | [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9346](https://github.com/sqlfluff/sqlfluff/pull/9346) | Redshift: parse ALTER TABLE ADD COLUMN attributes in any order (#9339) |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#833](https://github.com/Rekin226/aquascope/pull/833) | Use the outlet drainage area when finding donor gauges for a point |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#832](https://github.com/Rekin226/aquascope/pull/832) | Compare ungauged flow estimates from five and ten donor catchments |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#830](https://github.com/Rekin226/aquascope/pull/830) | Calculate gauge coverage from finite observations and their flags |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#836](https://github.com/Rekin226/aquascope/pull/836) | Record the fallback that ran in the study manifest |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#829](https://github.com/Rekin226/aquascope/pull/829) | Report the largest observation gaps with their own dates |
 <!-- MERGED:END -->
 
 </details>
