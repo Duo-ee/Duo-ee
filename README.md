@@ -1,27 +1,16 @@
 <!-- The merged PR table is updated by scripts/update_profile.py. -->
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/reactor-console-still.png">
-    <img src="./banner/reactor-console.svg" alt="Duo beside a rotating amber reactor." width="100%">
+    <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./banner/duo-console-compact-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/duo-console-wide-still.png">
+    <source media="(max-width: 900px)" srcset="./banner/duo-console-compact.svg">
+    <img src="./banner/duo-console-wide.svg" alt="Duo's amber reactor connects a row of SQL columns, a river network, and a directory tree." width="100%">
   </picture>
 </p>
 
 Hi, I'm Duo. My favorite part of debugging is finding the one query or file path that makes the bug show up every time.
 
-<p align="center">
-  <a href="https://github.com/sqlfluff/sqlfluff/pull/8869"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/alignment-deck-still.png">
-    <img src="./banner/alignment-deck.svg" width="255" alt="SQLFluff: watch SQL columns align. Open the performance fix.">
-  </picture></a>
-  <a href="https://github.com/Rekin226/aquascope/pull/850"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/reach-scan-still.png">
-    <img src="./banner/reach-scan.svg" width="255" alt="AquaScope: scan a river network. Open the New Zealand river matching project.">
-  </picture></a>
-  <a href="https://github.com/sharkdp/fd/pull/2208"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/path-trace-still.png">
-    <img src="./banner/path-trace.svg" width="255" alt="fd: trace a path through a directory tree. Open the Windows path fix.">
-  </picture></a>
-</p>
+[SQLFluff #8869](https://github.com/sqlfluff/sqlfluff/pull/8869) · [AquaScope #850](https://github.com/Rekin226/aquascope/pull/850) · [fd #2208](https://github.com/sharkdp/fd/pull/2208)
 
 <details>
 <summary>Recent merged pull requests</summary>
