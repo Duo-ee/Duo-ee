@@ -1,8 +1,8 @@
 <!-- The merged PR table is updated by scripts/update_profile.py. -->
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/profile-cover-still.png">
-    <img src="./banner/contribution-flow.svg" alt="Duo on GitHub" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/signal-ridge-still.png">
+    <img src="./banner/signal-ridge.svg" alt="Duo. A signal crosses a wireframe ridge from SQLFluff through AquaScope to fd." width="100%">
   </picture>
 </p>
 
