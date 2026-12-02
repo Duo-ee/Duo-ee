@@ -2,7 +2,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./banner/profile-cover-still.png">
-    <img src="./banner/profile-cover.svg" alt="Duo 的开源贡献手记：SQL 对齐、水文曲线和文件路径" width="100%">
+    <img src="./banner/contribution-flow.svg" alt="Duo 的开源贡献手记：SQL 对齐、水文曲线和文件路径" width="100%">
   </picture>
 </p>
 
