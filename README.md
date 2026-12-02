@@ -1,14 +1,29 @@
 <!-- The merged PR table is updated by scripts/update_profile.py. -->
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/signal-ridge-still.png">
-    <img src="./banner/signal-ridge.svg" alt="Duo. A signal crosses a wireframe ridge from SQLFluff through AquaScope to fd." width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/reactor-console-still.png">
+    <img src="./banner/reactor-console.svg" alt="Duo beside a rotating amber reactor." width="100%">
   </picture>
 </p>
 
 Hi, I'm Duo. SQLFluff once took 33.6 seconds to check the alignment of a single 200-column query on my Windows machine. The formatter kept walking the same syntax tree. [Cutting out those repeat visits](https://github.com/sqlfluff/sqlfluff/pull/8869) brought it down to 1.37 seconds.
 
 I've also worked on [matching river reaches in New Zealand](https://github.com/Rekin226/aquascope/pull/850) and [a Windows path bug](https://github.com/sharkdp/fd/pull/2208) that made `fd` miss files on network shares.
+
+<p align="center">
+  <a href="https://github.com/sqlfluff/sqlfluff/pull/8869"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/alignment-deck-still.png">
+    <img src="./banner/alignment-deck.svg" width="255" alt="SQLFluff: watch SQL columns align. Open the performance fix.">
+  </picture></a>
+  <a href="https://github.com/Rekin226/aquascope/pull/850"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/reach-scan-still.png">
+    <img src="./banner/reach-scan.svg" width="255" alt="AquaScope: scan a river network. Open the New Zealand river matching project.">
+  </picture></a>
+  <a href="https://github.com/sharkdp/fd/pull/2208"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/path-trace-still.png">
+    <img src="./banner/path-trace.svg" width="255" alt="fd: trace a path through a directory tree. Open the Windows path fix.">
+  </picture></a>
+</p>
 
 <details>
 <summary>Recent merged pull requests</summary>

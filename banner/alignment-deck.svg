@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="255" viewBox="0 0 480 255" role="img" aria-labelledby="title desc">
+  <title id="title">SQLFluff column alignment</title>
+  <desc id="desc">Three SQL aliases slide into one column. On a 200-column Windows benchmark the alignment check went from 33.6 seconds to 1.37 seconds.</desc>
+  <defs>
+    <linearGradient id="shell" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#171b22"/><stop offset=".55" stop-color="#101218"/><stop offset="1" stop-color="#1d1b19"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2=".5" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1a1d24"/><stop offset=".45" stop-color="#242323"/><stop offset="1" stop-color="#15171c"/>
+    </linearGradient>
+    <linearGradient id="caliper" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffc465" stop-opacity=".15"/><stop offset=".5" stop-color="#ffce81"/><stop offset="1" stop-color="#ffc465" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="ruler" width="16" height="6" patternUnits="userSpaceOnUse">
+      <path d="M.5 1v5" fill="none" stroke="#737780" stroke-width="1"/>
+    </pattern>
+    <filter id="bloom" x="-160%" y="-160%" width="420%" height="420%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; }
+    .code { font-size: 22px; }
+    .code text { font-family: Consolas, "Liberation Mono", monospace; }
+    .col { transform-box: fill-box; }
+    @keyframes row-a { 0%,13%,100% { transform: translateX(-51px); } 37%,79% { transform: translateX(0); } }
+    @keyframes row-b { 0%,16%,100% { transform: translateX(-13px); } 44%,79% { transform: translateX(0); } }
+    @keyframes row-c { 0%,20%,100% { transform: translateX(-34px); } 51%,79% { transform: translateX(0); } }
+    @keyframes measure { 0%,15%,100% { opacity:.22; } 47%,75% { opacity:.95; } }
+    @keyframes cursor { 0%,12%,100% { transform:translateY(0); opacity:0; } 18% { opacity:.9; } 48% { transform:translateY(94px); opacity:.9; } 55%,90% { transform:translateY(94px); opacity:0; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .r1 { animation:row-a 8s ease-in-out infinite; }
+      .r2 { animation:row-b 8s ease-in-out infinite; }
+      .r3 { animation:row-c 8s ease-in-out infinite; }
+      .guide { animation:measure 8s ease-in-out infinite; }
+      .cursor { animation:cursor 8s ease-in-out infinite; }
+    }
+  </style>
+  <rect x="1" y="1" width="478" height="253" rx="12" fill="url(#shell)" stroke="#424752" stroke-width="2"/>
+  <text x="24" y="37" fill="#f4efe2" font-size="25" font-weight="700">SQLFluff</text>
+  <path d="M384 28h58m-42-5v9m11-6v5m12-9v10m11-6v5" fill="none" stroke="#80828b" stroke-width="1.5"/>
+  <path d="M34 62h394l16 12v109l-22 13H35l-8-9V74z" fill="#0d1016" stroke="#383c46"/>
+  <path d="M38 57h390l13 13v109l-11 11H38l-10-10V69z" fill="url(#glass)" stroke="#50545c"/>
+  <text x="56" y="72" fill="#cdb996" font-family="Consolas, monospace" font-size="13" letter-spacing="1.6">SELECT</text>
+  <path d="M56 76h368m-368 107h368" fill="none" stroke="#393b42"/>
+  <path d="M61 76h20m-20 0v6m363 94v7h-20" fill="none" stroke="#9b865d" stroke-width="1.5"/>
+  <path d="M139 75h272v5H139z" fill="url(#ruler)" opacity=".64"/>
+  <g class="guide" opacity=".87">
+    <path d="M235 82v95" stroke="url(#caliper)" stroke-width="5" opacity=".23"/>
+    <path d="M235 82v95" stroke="#f6be62" stroke-dasharray="2 4" opacity=".85"/>
+    <path d="M231 80h8l-4 5zm0 99h8l-4-5z" fill="#ffc465"/>
+  </g>
+  <g class="cursor" opacity="0">
+    <circle cx="235" cy="83" r="4" fill="#ffc465" filter="url(#bloom)"/>
+    <circle cx="235" cy="83" r="2" fill="#ffedbc"/>
+  </g>
+  <g class="code">
+    <g fill="#bfc5cd"><text x="89" y="107">id</text><text x="89" y="137">station</text><text x="89" y="167">flow</text></g>
+    <g class="col r1"><text x="245" y="107" fill="#ffd18b" font-family="Consolas, monospace">AS <tspan fill="#eeebe2">site,</tspan></text></g>
+    <g class="col r2"><text x="245" y="137" fill="#ffd18b" font-family="Consolas, monospace">AS <tspan fill="#eeebe2">name,</tspan></text></g>
+    <g class="col r3"><text x="245" y="167" fill="#ffd18b" font-family="Consolas, monospace">AS <tspan fill="#eeebe2">q</tspan></text></g>
+  </g>
+  <text x="24" y="232" fill="#bdc1cc" font-size="18">Column alignment</text>
+  <text x="455" y="232" fill="#ffd18b" font-size="17" text-anchor="end">33.6 s &#8594; 1.37 s</text>
+</svg>
