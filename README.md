@@ -1,26 +1,20 @@
-<!-- 近期合并记录由 scripts/update_profile.py 自动更新。 -->
+<!-- The merged PR table is updated by scripts/update_profile.py. -->
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./banner/profile-cover-still.png">
-    <img src="./banner/contribution-flow.svg" alt="Duo 的开源贡献手记：SQL 对齐、水文曲线和文件路径" width="100%">
+    <img src="./banner/contribution-flow.svg" alt="Duo on GitHub" width="100%">
   </picture>
 </p>
 
-我是 Duo。我喜欢追查那些结果看起来合理、仔细一看却有问题的程序。下面是我参与并已合并的三个改动。
+Hi, I'm Duo. SQLFluff once took 33.6 seconds to check the alignment of a single 200-column query on my Windows machine. The formatter kept walking the same syntax tree. [Cutting out those repeat visits](https://github.com/sqlfluff/sqlfluff/pull/8869) brought it down to 1.37 seconds.
 
-- 在 SQLFluff，我发现格式化宽表查询时，程序会反复遍历同一段语法树。改成一次查找对齐位置后，在我的 Windows 测试里，一条 200 列查询的对齐检查从 33.6 秒降到了 1.37 秒。[SQLFluff #8869](https://github.com/sqlfluff/sqlfluff/pull/8869)
-- 在 AquaScope，我给新西兰河段做了 GEOGLOWS 和 SWORD 的对照表。构建程序筛过 15,691 条河段，给其中 1,078 条分配了候选编号，14 条有歧义的河段留空，供以后复核。[AquaScope #850](https://github.com/Rekin226/aquascope/pull/850)
-- 在 fd，我修过一个 Windows 上容易误判的问题：共享目录里明明有文件，搜索却没有输出。原因是处理扩展路径时丢了绝对路径前缀。我保留了对应的回归测试。[fd #2208](https://github.com/sharkdp/fd/pull/2208)
-
-这些开源贡献使用了 AI 辅助。最近合并的其他改动可以在 [我的 GitHub PR 记录](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee) 中找到。
-
-### 近期合并的贡献
+I've also worked on [matching river reaches in New Zealand](https://github.com/Rekin226/aquascope/pull/850) and [a Windows path bug](https://github.com/sharkdp/fd/pull/2208) that made `fd` miss files on network shares.
 
 <details>
-<summary>展开最近更新的八条合并记录</summary>
+<summary>Recent merged pull requests</summary>
 
 <!-- MERGED:START -->
-| 仓库 | PR | 改动 |
+| Repository | PR | Change |
 |:--|:--|:--|
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#846](https://github.com/Rekin226/aquascope/pull/846) | Resample ungrouped tables to daily means |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#850](https://github.com/Rekin226/aquascope/pull/850) | Build the NZ GEOGLOWS-to-SWORD Archive crosswalk |
@@ -32,10 +26,8 @@
 | [Pr0xS/PixelDeck](https://github.com/Pr0xS/PixelDeck) | [#105](https://github.com/Pr0xS/PixelDeck/pull/105) | fix: explain when groups export at Base size |
 <!-- MERGED:END -->
 
+[All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee)
+
 </details>
 
-### 我平时关注什么
-
-解析器怎样兼顾灵活性与准确性，开发工具还能怎样提速，以及手里的数据究竟能支持哪些判断。我也喜欢追问：一个测试通过了，它真的覆盖了用户遇到的问题吗？
-
-<sub>Duo-ee 的意思是「对！」。</sub>
+<sub>I use AI tools when working on patches.</sub>
