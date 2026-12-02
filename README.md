@@ -6,9 +6,7 @@
   </picture>
 </p>
 
-Hi, I'm Duo. SQLFluff once took 33.6 seconds to check the alignment of a single 200-column query on my Windows machine. The formatter kept walking the same syntax tree. [Cutting out those repeat visits](https://github.com/sqlfluff/sqlfluff/pull/8869) brought it down to 1.37 seconds.
-
-I've also worked on [matching river reaches in New Zealand](https://github.com/Rekin226/aquascope/pull/850) and [a Windows path bug](https://github.com/sharkdp/fd/pull/2208) that made `fd` miss files on network shares.
+Hi, I'm Duo. My favorite part of debugging is finding the one query or file path that makes the bug show up every time.
 
 <p align="center">
   <a href="https://github.com/sqlfluff/sqlfluff/pull/8869"><picture>
