@@ -1,6 +1,9 @@
 <!-- 近期合并记录由 scripts/update_profile.py 自动更新。 -->
 <p align="center">
-  <img src="./banner/profile-cover.svg" alt="Duo 的开源主页" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./banner/profile-cover-still.png">
+    <img src="./banner/profile-cover.svg" alt="Duo 的开源贡献手记：SQL 对齐、水文曲线和文件路径" width="100%">
+  </picture>
 </p>
 
 我是 Duo。我喜欢追查那些结果看起来合理、仔细一看却有问题的程序。下面是我参与并已合并的三个改动。

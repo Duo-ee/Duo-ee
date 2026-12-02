@@ -1,24 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Duo — building with curiosity</title>
-<desc id="desc">An illustrated open-source notebook with a river and a constellation of nodes.</desc>
-<rect width="1200" height="300" rx="18" fill="#f4eee4"/>
-<path d="M0 217 C 159 160, 260 282, 432 217 S 756 157, 898 224 S 1092 260, 1200 205 V300 H0Z" fill="#e7ddcb"/>
-<path d="M0 254 C 166 194, 275 316, 433 254 S 735 197, 902 254 S 1080 294, 1200 247" fill="none" stroke="#91a99d" stroke-width="2" opacity=".65"/>
-<path d="M-8 278 C 160 221, 277 336, 435 278 S 737 223, 898 278 S 1088 316, 1207 268" fill="none" stroke="#91a99d" stroke-width="2" opacity=".45"/>
-<text x="65" y="54" font-family="Verdana, sans-serif" font-size="12" letter-spacing="3" fill="#7b8e7f">OPEN SOURCE  /  FIELD NOTES</text>
-<text x="61" y="141" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#263d3a">Hello, I'm Duo.</text>
-<text x="65" y="181" font-family="Verdana, sans-serif" font-size="17" fill="#51665d">SQL · DATA · SOFTWARE THAT HOLDS UP</text>
-<rect x="67" y="209" width="112" height="31" rx="15.5" fill="#d8e1d5"/><text x="86" y="230" font-family="Verdana, sans-serif" font-size="11" letter-spacing="1" fill="#37594b">DUO-EE  ↗</text>
-<g transform="translate(846 40)">
-<rect x="0" y="0" width="290" height="218" rx="12" fill="#fbf8f2" stroke="#d8cbb7"/>
-<rect x="0" y="0" width="290" height="38" rx="12" fill="#e6dfd2"/>
-<path d="M0 26 H290 V38 H0Z" fill="#e6dfd2"/>
-<circle cx="20" cy="19" r="4" fill="#c58569"/><circle cx="34" cy="19" r="4" fill="#d1af70"/><circle cx="48" cy="19" r="4" fill="#8ca796"/>
-<text x="75" y="23" font-family="monospace" font-size="11" fill="#728277">notes / 001</text>
-<path d="M35 167 L82 113 L129 139 L185 80 L249 111" fill="none" stroke="#829e8d" stroke-width="2.5"/>
-<path d="M35 167 L95 171 L129 139 L185 153 L249 111" fill="none" stroke="#d9bb86" stroke-width="2"/>
-<g fill="#496d5c"><circle cx="35" cy="167" r="5"/><circle cx="82" cy="113" r="5"/><circle cx="129" cy="139" r="6"/><circle cx="185" cy="80" r="5"/><circle cx="249" cy="111" r="5"/></g>
-<g fill="#c49c65"><circle cx="95" cy="171" r="4"/><circle cx="185" cy="153" r="4"/></g>
-<text x="32" y="202" font-family="monospace" font-size="10" fill="#829388" letter-spacing="1">BUILD  /  TEST  /  LEARN</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+  <title id="title">Duo 的开源手记</title>
+  <desc id="desc">三行 SQL 对齐后，一条水文曲线从左向右绘出，文件路径的终点随之亮起。</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.28" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102620"/><stop offset=".55" stop-color="#123730"/><stop offset="1" stop-color="#112c28"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#78c4a5"/><stop offset=".6" stop-color="#b1e4bd"/><stop offset="1" stop-color="#d6c28b"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b2cdb5" opacity=".16"/>
+    </pattern>
+    <clipPath id="cover"><rect width="1200" height="312" rx="20"/></clipPath>
+    <path id="river" pathLength="1" d="M682 172 C696 171 702 170 711 164 S725 151 736 156 S750 170 762 159 S777 137 785 141 S797 149 808 123 S827 78 837 91 S844 134 857 137 S873 125 884 132 S894 147 909 144"/>
+    <style>
+      .project { fill:#e6efdc; font: 600 22px 'Segoe UI',Arial,sans-serif; }
+      .caption { fill:#b5c7b8; font: 24px 'Microsoft YaHei','PingFang SC',sans-serif; letter-spacing:2px; }
+      .bars { fill:none; stroke-width:7; stroke-linecap:round; }
+      .branch { fill:none; stroke:#769686; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+      @media (max-width: 620px) {
+        .project { font-size:32px; }
+        .caption { font-size:32px; letter-spacing:0; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .align-a { animation:align-a 10s ease-in-out infinite; }
+        .align-b { animation:align-b 10s ease-in-out infinite; }
+        .align-c { animation:align-c 10s ease-in-out infinite; }
+        .draw { stroke-dasharray:1; animation:draw 10s ease-in-out infinite; }
+        .route { stroke-dasharray:1; animation:route 10s ease-in-out infinite; }
+        .beacon { animation:beacon 10s ease-in-out infinite; }
+      }
+      @keyframes align-a { 0%,8%,100% {transform:translateX(-18px)} 24%,82% {transform:translateX(0)} }
+      @keyframes align-b { 0%,8%,100% {transform:translateX(17px)} 26%,82% {transform:translateX(0)} }
+      @keyframes align-c { 0%,8%,100% {transform:translateX(-9px)} 28%,82% {transform:translateX(0)} }
+      @keyframes draw {
+        0%,26% {stroke-dashoffset:1;opacity:0}
+        28% {stroke-dashoffset:1;opacity:1}
+        56%,82% {stroke-dashoffset:0;opacity:1}
+        99%,100% {stroke-dashoffset:0;opacity:0}
+      }
+      @keyframes route {
+        0%,52% {stroke-dashoffset:1;opacity:0}
+        54% {stroke-dashoffset:1;opacity:1}
+        68%,82% {stroke-dashoffset:0;opacity:1}
+        99%,100% {stroke-dashoffset:0;opacity:0}
+      }
+      @keyframes beacon { 0%,62%,100% {opacity:0} 72%,82% {opacity:1} }
+    </style>
+  </defs>
+  <g clip-path="url(#cover)">
+    <rect width="1200" height="312" fill="url(#paper)"/>
+    <!-- The contour lines echo the rivers on the original field-notes cover. -->
+    <g fill="none" stroke="#7caa90" stroke-width="1.1" opacity=".14">
+      <path d="M-48 247 C48 239 79 275 165 242 S315 168 420 209 S582 323 703 281 S897 223 1003 238 S1144 267 1251 210"/>
+      <path d="M-40 264 C53 253 85 290 175 258 S323 182 428 222 S591 336 713 294 S910 235 1012 251 S1158 279 1255 225"/>
+      <path d="M-38 281 C58 268 92 306 184 273 S334 197 439 237 S604 351 725 308 S923 249 1022 265 S1169 291 1264 239"/>
+      <path d="M-42 299 C68 279 104 320 196 288 S346 211 449 251 S617 361 744 320 S936 262 1036 280 S1181 305 1274 253"/>
+    </g>
+    <rect x="414" y="38" width="735" height="225" fill="url(#grid)"/>
+    <g>
+      <text x="65" y="173" fill="#f4efdc" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="124" letter-spacing="-8">Duo<tspan fill="#e1ab73">.</tspan></text>
+      <text class="caption" x="73" y="224">开源贡献手记</text>
+    </g>
+    <path d="M389 56 V257" stroke="#688a79" opacity=".42"/>
+    <!-- SQL tokens slide into the same alias column. -->
+    <g class="bars">
+      <path d="M453 112h27 M453 143h43 M453 174h32" stroke="#88bba4"/>
+      <path d="M494 112h14 M510 143h10 M499 174h21" stroke="#4f7f71"/>
+      <g class="align-a"><path d="M556 112h32" stroke="#ebc08b"/><path d="M601 112h16" stroke="#92ae99"/></g>
+      <g class="align-b"><path d="M556 143h21" stroke="#ebc08b"/><path d="M591 143h30" stroke="#92ae99"/></g>
+      <g class="align-c"><path d="M556 174h37" stroke="#ebc08b"/><path d="M607 174h8" stroke="#92ae99"/></g>
+    </g>
+    <path d="M552 88v106" stroke="#a0bfa8" stroke-width="1" stroke-dasharray="2 6" opacity=".65"/>
+    <text class="project" x="452" y="239">SQLFluff</text>
+    <!-- A quiet base curve stays legible before the moving stroke arrives. -->
+    <path d="M682 91v98h227" fill="none" stroke="#65877a" stroke-width="1.5"/>
+    <g fill="none" stroke="#789886" stroke-dasharray="2 6" opacity=".47">
+      <path d="M683 110h226 M683 148h226"/>
+    </g>
+    <use href="#river" fill="none" stroke="#718f7d" stroke-width="3"/>
+    <use href="#river" fill="none" stroke="url(#water)" stroke-width="4.5" stroke-linecap="round" class="draw"/>
+    <text class="project" x="681" y="239">AquaScope</text>
+    <!-- One matching file is singled out from two branches. -->
+    <g class="branch">
+      <path d="M962 151h35q8 0 8-8v-23q0-8 8-8h40"/>
+      <path d="M962 151h122"/>
+      <path d="M997 151q8 0 8 8v15q0 8 8 8h77"/>
+    </g>
+    <path class="route" d="M962 151h35q8 0 8 8v15q0 8 8 8h77" pathLength="1" fill="none" stroke="#ebbe83" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#17372d" stroke="#aac7af" stroke-width="2">
+      <circle cx="962" cy="151" r="5"/><circle cx="1058" cy="112" r="4"/><circle cx="1089" cy="151" r="4"/>
+    </g>
+    <circle cx="1095" cy="182" r="5" fill="#ecc087"/>
+    <g class="beacon" fill="none" stroke="#efc891">
+      <circle cx="1095" cy="182" r="11" opacity=".8"/><circle cx="1095" cy="182" r="17" opacity=".25"/>
+    </g>
+    <text class="project" x="962" y="239">fd</text>
+  </g>
 </svg>
