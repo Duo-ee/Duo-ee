@@ -67,8 +67,8 @@ def shorten(title: str, width: int = 72) -> str:
 
 def render(prs: list[dict[str, str]]) -> str:
     if not prs:
-        return "_Nothing merged yet._"
-    lines = ["| Repository | PR | Change |", "|:--|:--|:--|"]
+        return "_暂无已合并的 PR。_"
+    lines = ["| 仓库 | PR | 改动 |", "|:--|:--|:--|"]
     for pr in prs:
         repo = pr["repo"]
         number = pr["number"]

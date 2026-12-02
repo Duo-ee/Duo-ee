@@ -1,72 +1,38 @@
-<!-- The merged PR table is updated by scripts/update_profile.py. -->
+<!-- 近期合并记录由 scripts/update_profile.py 自动更新。 -->
 <p align="center">
-  <img src="./banner/profile-cover.svg" alt="Duo — open source, SQL and software that holds up in the real world" width="100%">
+  <img src="./banner/profile-cover.svg" alt="Duo 的开源主页" width="100%">
 </p>
 
-### Hi, I'm Duo. <sub>对！</sub>
+我是 Duo。我喜欢追查那些结果看起来合理、仔细一看却有问题的程序。下面是我参与并已合并的三个改动。
 
-I contribute to open-source projects, mostly around **SQL tooling, parsers and data**.
-I like tracing a surprising result back to its cause, making a focused change,
-and leaving a test that explains why it matters.
+- 在 SQLFluff，我发现格式化宽表查询时，程序会反复遍历同一段语法树。改成一次查找对齐位置后，在我的 Windows 测试里，一条 200 列查询的对齐检查从 33.6 秒降到了 1.37 秒。[SQLFluff #8869](https://github.com/sqlfluff/sqlfluff/pull/8869)
+- 在 AquaScope，我给新西兰河段做了 GEOGLOWS 和 SWORD 的对照表。构建程序筛过 15,691 条河段，给其中 1,078 条分配了候选编号，14 条有歧义的河段留空，供以后复核。[AquaScope #850](https://github.com/Rekin226/aquascope/pull/850)
+- 在 fd，我修过一个 Windows 上容易误判的问题：共享目录里明明有文件，搜索却没有输出。原因是处理扩展路径时丢了绝对路径前缀。我保留了对应的回归测试。[fd #2208](https://github.com/sharkdp/fd/pull/2208)
 
-`SQL` &nbsp; `Python` &nbsp; `parsers` &nbsp; `data tools` &nbsp; `open source`
+这些开源贡献使用了 AI 辅助。最近合并的其他改动可以在 [我的 GitHub PR 记录](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee) 中找到。
 
----
-
-### Selected contributions
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<strong>01 / SQLFLUFF</strong><br><br>
-<strong>Making SQL tooling more precise</strong><br><br>
-Dialect grammar, parsing and performance work across real-world SQL. An alignment improvement reduced a 200-column query from 33.6s to 1.37s in the reported benchmark.<br><br>
-<a href="https://github.com/sqlfluff/sqlfluff/pull/8869">Explore the change →</a>
-</td>
-<td width="33%" valign="top">
-<strong>02 / AQUASCOPE</strong><br><br>
-<strong>Making water data more useful</strong><br><br>
-Contributions to archive quality and hydrology: handling partial station harvests and measuring trends across gaps in calendar time.<br><br>
-<a href="https://github.com/Rekin226/aquascope/pull/684">Station harvests →</a> · <a href="https://github.com/Rekin226/aquascope/pull/671">Trend analysis →</a>
-</td>
-<td width="33%" valign="top">
-<strong>03 / FD</strong><br><br>
-<strong>Getting the details right</strong><br><br>
-Fixed an edge case where Windows verbatim paths did not remain absolute under <code>--absolute-path</code>.<br><br>
-<a href="https://github.com/sharkdp/fd/pull/2208">See the pull request →</a>
-</td>
-</tr>
-</table>
-
-### Recent merged work
-
-A small, automatically refreshed window into the work. [See all merged pull requests →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee)
+### 近期合并的贡献
 
 <details>
-<summary><b>Open the latest eight contributions</b></summary>
-<br>
+<summary>展开最近更新的八条合并记录</summary>
 
 <!-- MERGED:START -->
-| Repository | PR | Change |
+| 仓库 | PR | 改动 |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#846](https://github.com/Rekin226/aquascope/pull/846) | Resample ungrouped tables to daily means |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#850](https://github.com/Rekin226/aquascope/pull/850) | Build the NZ GEOGLOWS-to-SWORD Archive crosswalk |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#843](https://github.com/Rekin226/aquascope/pull/843) | Preserve numeric observations when filling missing values |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#842](https://github.com/Rekin226/aquascope/pull/842) | Preserve normal observations when outlier indexes repeat |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#841](https://github.com/Rekin226/aquascope/pull/841) | Report day-long outages in subdaily quality records |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#780](https://github.com/Rekin226/aquascope/pull/780) | feat: look up names for snapped river reaches |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#834](https://github.com/Rekin226/aquascope/pull/834) | Record the fingerprint of the result Studio actually saves |
 | [Pr0xS/PixelDeck](https://github.com/Pr0xS/PixelDeck) | [#105](https://github.com/Pr0xS/PixelDeck/pull/105) | fix: explain when groups export at Base size |
-| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9346](https://github.com/sqlfluff/sqlfluff/pull/9346) | Redshift: parse ALTER TABLE ADD COLUMN attributes in any order (#9339) |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#833](https://github.com/Rekin226/aquascope/pull/833) | Use the outlet drainage area when finding donor gauges for a point |
 <!-- MERGED:END -->
 
 </details>
 
-### Things I'm curious about
+### 我平时关注什么
 
-How parsers balance flexibility and precision · making developer tools faster ·
-what data can and cannot tell us · the difference between passing a test and
-getting the behavior right.
+解析器怎样兼顾灵活性与准确性，开发工具还能怎样提速，以及手里的数据究竟能支持哪些判断。我也喜欢追问：一个测试通过了，它真的覆盖了用户遇到的问题吗？
 
----
-
-<sub>**Duo-ee** means 对！ · Open-source contributions with AI assistance.</sub>
+<sub>Duo-ee 的意思是「对！」。</sub>
