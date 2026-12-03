@@ -18,6 +18,7 @@ Hi, I'm Duo. My favorite part of debugging is finding the one query or file path
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#848](https://github.com/Rekin226/aquascope/pull/848) | Serialize pandas missing values as JSON null |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#846](https://github.com/Rekin226/aquascope/pull/846) | Resample ungrouped tables to daily means |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#850](https://github.com/Rekin226/aquascope/pull/850) | Build the NZ GEOGLOWS-to-SWORD Archive crosswalk |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#843](https://github.com/Rekin226/aquascope/pull/843) | Preserve numeric observations when filling missing values |
@@ -25,7 +26,6 @@ Hi, I'm Duo. My favorite part of debugging is finding the one query or file path
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#841](https://github.com/Rekin226/aquascope/pull/841) | Report day-long outages in subdaily quality records |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#780](https://github.com/Rekin226/aquascope/pull/780) | feat: look up names for snapped river reaches |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#834](https://github.com/Rekin226/aquascope/pull/834) | Record the fingerprint of the result Studio actually saves |
-| [Pr0xS/PixelDeck](https://github.com/Pr0xS/PixelDeck) | [#105](https://github.com/Pr0xS/PixelDeck/pull/105) | fix: explain when groups export at Base size |
 <!-- MERGED:END -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee)
