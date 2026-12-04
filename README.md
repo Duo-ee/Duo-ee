@@ -18,14 +18,14 @@ Hi, I'm Duo. My favorite part of debugging is finding the one query or file path
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#853](https://github.com/Rekin226/aquascope/pull/853) | Keep Hargreaves evapotranspiration non-negative in cold weather |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#849](https://github.com/Rekin226/aquascope/pull/849) | Add a shared Hydrocron client for SWOT observations |
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#847](https://github.com/Rekin226/aquascope/pull/847) | Preserve missing observations during normalization |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#848](https://github.com/Rekin226/aquascope/pull/848) | Serialize pandas missing values as JSON null |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#846](https://github.com/Rekin226/aquascope/pull/846) | Resample ungrouped tables to daily means |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#850](https://github.com/Rekin226/aquascope/pull/850) | Build the NZ GEOGLOWS-to-SWORD Archive crosswalk |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#843](https://github.com/Rekin226/aquascope/pull/843) | Preserve numeric observations when filling missing values |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#842](https://github.com/Rekin226/aquascope/pull/842) | Preserve normal observations when outlier indexes repeat |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#841](https://github.com/Rekin226/aquascope/pull/841) | Report day-long outages in subdaily quality records |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#780](https://github.com/Rekin226/aquascope/pull/780) | feat: look up names for snapped river reaches |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#834](https://github.com/Rekin226/aquascope/pull/834) | Record the fingerprint of the result Studio actually saves |
 <!-- MERGED:END -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee)
