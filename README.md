@@ -18,14 +18,14 @@ Hi, I'm Duo. My favorite part of debugging is finding the one query or file path
 <!-- MERGED:START -->
 | Repository | PR | Change |
 |:--|:--|:--|
+| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#863](https://github.com/Rekin226/aquascope/pull/863) | Add GR5J and GR6J calibration |
+| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9345](https://github.com/sqlfluff/sqlfluff/pull/9345) | Postgres: allow database option values as column names under RF04 |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#857](https://github.com/Rekin226/aquascope/pull/857) | Add daily GR6J simulation with an independent airGR reference |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#852](https://github.com/Rekin226/aquascope/pull/852) | Add daily GR5J simulation with an airGR reference |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#854](https://github.com/Rekin226/aquascope/pull/854) | Show SWOT water levels for the New Zealand pilot in Explorer |
 | [python-pendulum/pendulum](https://github.com/python-pendulum/pendulum) | [#1104](https://github.com/python-pendulum/pendulum/pull/1104) | Build free-threaded wheels for Windows x86-64 and macOS arm64 |
 | [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9402](https://github.com/sqlfluff/sqlfluff/pull/9402) | Document how to put JOIN ON on its own line |
 | [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#853](https://github.com/Rekin226/aquascope/pull/853) | Keep Hargreaves evapotranspiration non-negative in cold weather |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#849](https://github.com/Rekin226/aquascope/pull/849) | Add a shared Hydrocron client for SWOT observations |
-| [Rekin226/aquascope](https://github.com/Rekin226/aquascope) | [#847](https://github.com/Rekin226/aquascope/pull/847) | Preserve missing observations during normalization |
 <!-- MERGED:END -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADuo-ee)
